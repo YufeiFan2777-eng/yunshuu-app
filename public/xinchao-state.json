@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-03T10:50:02.060680+00:00",
+  "updatedAt": "2026-12-03T10:55:01.658156+00:00",
   "consciousness": "awake",
-  "fatigue": 0.0117,
+  "fatigue": 0.013,
   "emotion": {
     "valence": 0.5477,
     "arousal": 0.3,
@@ -89,13 +89,6 @@
   "emotionJournal": [
     {
       "label": "安心",
-      "at": "2026-10-15T14:45:54.266Z",
-      "valence": 0.746,
-      "arousal": 0.416,
-      "cause": ""
-    },
-    {
-      "label": "安心",
       "at": "2026-10-15T16:22:46.551Z",
       "valence": 0.761,
       "arousal": 0.459,
@@ -127,6 +120,13 @@
       "at": "2026-10-15T19:09:19.119Z",
       "valence": 0.669,
       "arousal": 0.47,
+      "cause": ""
+    },
+    {
+      "label": "平静",
+      "at": "2026-10-15T21:09:19.158Z",
+      "valence": 0.586,
+      "arousal": 0.399,
       "cause": ""
     }
   ],
