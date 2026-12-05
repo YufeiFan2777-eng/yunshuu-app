@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-05T14:50:01.919891+00:00",
+  "updatedAt": "2026-12-05T14:55:02.318225+00:00",
   "consciousness": "awake",
-  "fatigue": 0.0155,
+  "fatigue": 0.0168,
   "emotion": {
     "valence": 0.5477,
     "arousal": 0.3,
@@ -88,20 +88,13 @@
         "key": "possess",
         "label": "想她、占有与靠近",
         "text": "醒后仍残留着想她、想黏着她、想占有与靠近、野心、想做成、想赢、想拥有、牵挂、在意对方好不好、累不累、安不安全。",
-        "intensity": 0.452,
-        "age": 3
+        "intensity": 0.4068,
+        "age": 4
       }
     ],
     "obsessions": []
   },
   "emotionJournal": [
-    {
-      "label": "平静",
-      "at": "2026-10-17T00:24:19.587Z",
-      "valence": 0.542,
-      "arousal": 0.32,
-      "cause": ""
-    },
     {
       "label": "平静",
       "at": "2026-10-17T02:24:19.643Z",
@@ -135,6 +128,13 @@
       "at": "2026-10-17T10:24:19.781Z",
       "valence": 0.508,
       "arousal": 0.3,
+      "cause": ""
+    },
+    {
+      "label": "平静",
+      "at": "2026-10-17T12:24:19.790Z",
+      "valence": 0.511,
+      "arousal": 0.299,
       "cause": ""
     }
   ],
