@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-08T08:05:02.157365+00:00",
+  "updatedAt": "2026-12-08T08:10:02.237031+00:00",
   "consciousness": "awake",
-  "fatigue": 0,
+  "fatigue": 0.0008,
   "emotion": {
     "valence": 0.5477,
     "arousal": 0.3,
